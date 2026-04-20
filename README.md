@@ -8,7 +8,7 @@ for HR leaders and management.
 
 
 ## Dataset used: 
-<a href=”https://github.com/msmpofu/Excel-Hub/blob/main/HR-Attrition-KPI-Dashboard.xlsx”>Dataset</a>
+<a href="https://github.com/msmpofu/Excel-Hub/blob/main/HR-Attrition-KPI-Dashboard.xlsx">Dataset</a>
 
 
 ✅ Built as a portfolio-ready analytics project  
@@ -33,7 +33,7 @@ This dashboard helps answer key HR questions such as:
 
 These KPIs provide an executive snapshot of workforce health.
 
-<a href= “https://github.com/msmpofu/Excel-Hub/blob/main/HRscreenshot.png”>View Dashboard</a>
+<a href= "https://github.com/msmpofu/Excel-Hub/blob/main/HRscreenshot.png">View Dashboard</a>
 
 
 ## Analysis & Insights
